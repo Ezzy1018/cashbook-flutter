@@ -1,0 +1,12 @@
+.dart_tool/
+.packages
+.pub/
+build/
+.dart_tool/**
+**/*.iml
+.idea/
+.vscode/
+android/
+ios/
+flutter_export_environment.sh
+.env
